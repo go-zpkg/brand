@@ -32,5 +32,5 @@ jobs:
       # directory's name — would ask about an organization called "brand".
       - name: brandcheck
         run: |
-          go install github.com/go-fleettools/fleettools/cmd/brandcheck@v0.94.0
+          go -C "${{ github.workspace }}/tools/brandcheck" install github.com/go-fleettools/fleettools/cmd/brandcheck
           "$(go env GOPATH)/bin/brandcheck" --org go-zpkg .
